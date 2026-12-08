@@ -13,6 +13,11 @@ body {
   justify-content: center;
 }
 
+.header-clinica{
+  display: flex;
+  align-items: center;
+}
+
 .logo {
   width: 6rem;
   height: auto;
@@ -29,13 +34,19 @@ body {
   flex-flow: column;
   width: 100%;
 }
+
+.header-botoes {
+  display: flex;
+  align-items: center;
+}
+
 .menu {
   width: 15%;
   background-color: aqua;
   padding: 10px 20px 0px;
 }
 .header {
-  background-color: rgb(5, 108, 108);
+  background: linear-gradient(161deg, #2e2e2e 5%, #e6e6e6 47%, #7a7a7a 100%);
   min-height: 100px;
   min-width: 100%;
   display: flex;
@@ -45,11 +56,18 @@ body {
 .botao-menu {
   display: inline-block;
   padding: 12px 24px;
-  background-color: rgb(219, 230, 67);
+  background-color: rgb(67, 230, 176);
   text-decoration: none;
   border-radius: 60px;
   margin-right: 1rem;
-  margin-top: 1rem;
+  align-items: center;
+}
+
+.doctor {
+  width: 50%;
+  height: 500px;
+  overflow: hidden;
+  margin: auto;
 }
 
 .content {
