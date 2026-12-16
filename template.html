@@ -5,6 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Health care - Clinica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="base.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,50 +14,174 @@
   <body>
     <div class="wrapper">
       <div class="main">
-        <div class="header">
-          <!-- Aqui vai o seu header -->
+        <header class="header">
+          <a class="header-clinica" href="template.html">
+            <img class="logo" src="imgs/logo.png" alt="" />
+            <span class="header-titulo">Health Care</span>
+          </a>
 
-          <div class="header-clinica"><img
-            class="logo"
-            src="imgs/logo.png"
-            alt="logo clinica Health care"
-          />
-          <h1 class="header-titulo">Clinica Health care</h1></div>
-          
-          <div class="header-botoes">
-            <a href="menu.html" class="botao-menu">Menu</a>
+          <nav class="header-botoes" aria-label="Navegação principal">
+            <a href="template.html" class="botao-menu active" aria-current="page">Home</a>
             <a href="sobre.html" class="botao-menu">Sobre</a>
-            <a href="servicos.html" class="botao-menu">Serviços</a>
-            <a href="contato.html" class="botao-menu">Contato</a> </div>
-        </div>
+            <a href="servicos.html" class="botao-menu">
+              Serviços <span class="nav-chevron" aria-hidden="true">⌄</span>
+            </a>
+            <a href="contato.html" class="botao-menu">Contato</a>
+          </nav>
+
+          <a href="contato.html" class="header-appointment">
+            Agendar consulta <span aria-hidden="true">→</span>
+          </a>
+        </header>
 
         <!-- CONTENT -->
+          <main>
+            <section class="hero-section">
+              <div class="hero-slides">
+                <img src="imgs/doc1.jpg" alt="Primeiro medico" class="slide active">
+                <img src="imgs/doc2.jpg" alt="Segundo medico" class="slide">
+                <img src="imgs/doc4.jpg" alt="Terceiro medico" class="slide">
+              </div>
 
-        <div class="content">
-          <div class="doctor">
-            <img src="imgs/doc1.jpg" alt="Professional doctor picture"></div>
-          
-        </div>
+              <div class="hero-overlay"></div>
 
-        <div class="footer">
-            <div class="newsletter">
-                <h3>Assine nossa Newsletter e fique por dentro das novidades</h3>
-                <div class="newsletter-input">
-                    <input type="email" />
-                  <div class="icon"><img src="imgs/email.png" alt="email"></div>
+              <div class="hero-content">
+                <span class="badge">Cuidado especializado para você</span>
+                <h1>Tratamentos avançados para uma <span>vida melhor.</span></h1>
+                <p>Combinamos procedimentos modernos com atendimento humanizado, para oferecer a melhor experiência para você e sua familia.</p>
+
+                <div class="hero-buttons">
+                  <a href="servicos.html" class="btn-primary">Nossos Serviços →</a>
+                  <a href="contato.html" class="btn-secondary">Agendar consulta</a>
                 </div>
-                
-            </div>
-          
-          <div
+              </div>
+            </section>
 
-          <button>Menu</button>
-          <button>Serviços</button>
-          <button>Sobre</button>
-          <button>Contato</button>
+            <!-- CARDS EM GRADE (SERVICOS/ESPECIALIDADES DA CLINICA)-->
+
+            <section id="servicos" class="servicos-section">
+              <div class="cards-grid">
+                <div class="card card-verde">
+                  <div class="card-top">
+                    <img src="imgs/brain.svg" alt="Neurologia">
+                    <span class="arrow-btn">→</span>
+                  </div>
+                  <h3>Neurologia</h3>
+                  <p>Cuidado especializado para o cérebro e sistema nervoso.</p>
+                </div>
+
+                <div class="card card-azul">
+                  <div class="card-top">
+                    <img src="imgs/heart.svg" alt="Cardiologia">
+                    <span class="arrow-btn">→</span>
+                  </div>
+                  <h3>Cardiologia</h3>
+                  <p>Mantenha seu coração saudável e forte com nossos profissionais.</p>
+                </div>
+
+                <div class="card card-cinza">
+                  <div class="card-top">
+                    <img src="imgs/users.svg" alt="Clinica geral">
+                    <span class="arrow-btn">→</span>
+                  </div>
+                  <h3>Clinica geral</h3>
+                  <p>Atendimento completo e preventivo para toda a família.</p>
+                </div>
+              </div>
+            </section>
+          </main>
+
+        <!-- FOOTER -->
+
+        <footer>
+          <div id="footer-content">
+            <div id="footer-contacts">
+              <div> 
+                <img
+                  class="logo"
+                  src="imgs/logo.png"
+                  alt="logo clinica Health care"/>
+                </div>
+              <h1>Health Care</h1>
+              <p>Cuidando de você.</p>
+
+                <div id="footer-social-media">
+                  <a href="#" class="footer-link" id="instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+
+                  <a href="#" class="footer-link" id="facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+
+                  <a href="#" class="footer-link" id="whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </a>
+              </div>
             </div>
+            <ul class="footer-list">
+              <li>
+                <h3>Menu</h3>
+              </li>
+
+              <li>
+                <a href="#" class="footer-link">Home</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Sobre</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Serviços</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Contato</a>
+              </li>
+            </ul>
+
+            <div id="footer-subscribe">
+              <h3>Novidades</h3>
+              <p>Insira seu e-mail para ficar ciente das novidades na nossa newsletter</p>
+
+              <div id="input_group">
+                <input type="email" id="email">
+                <button>
+                  <i class="fa-solid fa-envelope"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="footer-copy">
+            &#169
+            2026 all rights reserved.
+          </div>
+
+        </footer>
+
+
+          
+          </div>
+          
         </div>
       </div>
     </div>
+    <script>
+      const slides = document.querySelectorAll(".hero-slides .slide");
+      let slideAtual = 0;
+
+      function trocarImagemMedico() {
+        // Remove a classe 'active' da imagem atual
+        slides[slideAtual].classList.remove("active");
+
+        // Avança para o próximo índice (volta para 0 quando chega no fim)
+        slideAtual = (slideAtual + 1) % slides.length;
+
+        // Adiciona 'active' na nova imagem
+        slides[slideAtual].classList.add("active");
+      }
+
+      // Executa a troca a cada 4000 milissegundos (4 segundos)
+      setInterval(trocarImagemMedico, 4000);
+    </script>
   </body>
 </html>
