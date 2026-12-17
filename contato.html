@@ -1,11 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato - Health care</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Health care - Contato</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="base.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="main">
+        <header class="header">
+          <a class="header-clinica" href="template.html">
+            <img class="logo" src="imgs/logo.png" alt="" />
+            <span class="header-titulo">Health Care</span>
+          </a>
+
+          <nav class="header-botoes" aria-label="Navegação principal">
+            <a href="template.html" class="botao-menu active" aria-current="page">Home</a>
+            <a href="sobre.html" class="botao-menu">Sobre</a>
+            <a href="servicos.html" class="botao-menu">
+              Serviços <span class="nav-chevron" aria-hidden="true">⌄</span>
+            </a>
+            <a href="contato.html" class="botao-menu">Contato</a>
+          </nav>
+
+          <a href="contato.html" class="header-appointment">
+            Agendar consulta <span aria-hidden="true">→</span>
+          </a>
+        </header>
+
+        <!-- CONTENT -->
+          <main>
+            <div>
+                <div>
+                    <h1>Nossas unidades</h1>
+                    <img src="imgs/clinicas/buenosAires.jpg">
+                    <h1><i>Buenos Aires</i></h1>
+
+                    
+                    <img src="imgs/clinicas/paraguai.webp">
+                    <h1>Paraguai</h1>
+
+                    <img src="imgs/clinicas/miami.jpg">
+                    <h1>Miami</h1>
+
+                    <img src="imgs/clinicas/saopaulo.jpg">
+                    <h1>São Paulo</h1>
+
+                    <img src="imgs/clinicas/dubai.jpg"
+                    <h1>Dubai</h1>
+
+                </div>
+                <form>
+                    <h2>Preencha com seus dados</h2>
+                    <p>Assim que possível, entraremos em contato para alinhar o melhor horário e data para uma consulta.</p>
+                    <h3>Nome completo:</h3>
+                    <input type="text">
+
+                    <h3>Endereço de e-mail:</h3>
+                    <input type="email">
+
+                    <h3>Número de telefone:</h3>
+                    <input type="tel">
+
+                    <h3>Assunto:</h3>
+                    <input type="text">
+
+                    <h3>Mensagem:</h3>
+                    <input type="text">
+
+                    <button>Enviar</button>
+
+
+                </form>
+            </div>
+
+
+          </main>
+
+        <!-- FOOTER -->
+
+        <footer>
+          <div id="footer-content">
+            <div id="footer-contacts">
+              <div> 
+                <img
+                  class="logo"
+                  src="imgs/logo.png"
+                  alt="logo clinica Health care"/>
+                </div>
+              <h1>Health Care</h1>
+              <p>Cuidando de você.</p>
+
+                <div id="footer-social-media">
+                  <a href="#" class="footer-link" id="instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+
+                  <a href="#" class="footer-link" id="facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+
+                  <a href="#" class="footer-link" id="whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </a>
+              </div>
+            </div>
+            <ul class="footer-list">
+              <li>
+                <h3>Menu</h3>
+              </li>
+
+              <li>
+                <a href="template.html" class="footer-link">Home</a>
+              </li>
+              <li>
+                <a href="sobre.html" class="footer-link">Sobre</a>
+              </li>
+              <li>
+                <a href="servicos.html" class="footer-link">Serviços</a>
+              </li>
+              <li>
+                <a href="contato.html" class="footer-link">Contato</a>
+              </li>
+            </ul>
+
+            <div id="footer-subscribe">
+              <h3>Novidades</h3>
+              <p>Insira seu e-mail para ficar ciente das novidades na nossa newsletter</p>
+
+              <div id="input_group">
+                <input type="email" id="email">
+                <button>
+                  <i class="fa-solid fa-envelope"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="footer-copy">
+            &#169
+            2026 all rights reserved.
+          </div>
+
+        </footer>
+
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <script>
+      const slides = document.querySelectorAll(".hero-slides .slide");
+      let slideAtual = 0;
+
+      function trocarImagemMedico() {
+        // Remove a classe 'active' da imagem atual
+        slides[slideAtual].classList.remove("active");
+
+        // Avança para o próximo índice (volta para 0 quando chega no fim)
+        slideAtual = (slideAtual + 1) % slides.length;
+
+        // Adiciona 'active' na nova imagem
+        slides[slideAtual].classList.add("active");
+      }
+
+      // Executa a troca a cada 4000 milissegundos (4 segundos)
+      setInterval(trocarImagemMedico, 4000);
+    </script>
+  </body>
 </html>
