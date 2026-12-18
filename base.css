@@ -546,3 +546,28 @@ footer {
     padding: 3rem 2rem;
   }
 }
+
+.contato-content {
+  display: flex;
+  margin-left: 80px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+.contato-content h1 {
+  display: block;
+}
+
+.contato-content p {
+  display: block;
+}
+
+.cards-unidades {
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+
+.card-buenosAires {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
