@@ -547,27 +547,123 @@ footer {
   }
 }
 
+/* CONTATO.HTML - CONTENT:*/
+
 .contato-content {
-  display: flex;
-  margin-left: 80px;
-  margin-top: 50px;
-  margin-bottom: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px clamp(1.5rem, 4vw, 3rem) 20px;
 }
 
 .contato-content h1 {
-  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin-bottom: 12px;
 }
 
-.contato-content p {
-  display: block;
+.contato-content > p {
+  margin-bottom: 24px;
 }
 
-.cards-unidades {
-  box-sizing: border-box;
-  align-items: center;
-  justify-content: center;
+.contato-content hr {
+  border: none;
+  border-top: 1px solid #000;
+  margin-bottom: 40px;
+}
 
-.card-buenosAires {
+.card-unidades {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.card-unidade {
+  background-color: #f0efea;
+  border-radius: 40px;
+  padding: 30px;
+}
+
+.card-unidade h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0;
+  margin-bottom: 8px;
+}
+
+.card-unidade address {
+  font-style: italic;
+  color: #888;
+}
+
+.card-unidade address a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.card-unidade-midia {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card-unidade-midia img,
+.card-unidade-midia iframe {
+  display: block;
+  width: 100%;
+  height: 350px;
+  border: 0;
+  object-fit: cover;
+}
+
+.contato-form {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px clamp(1.5rem, 4vw, 3rem) 60px; /*o que exatamente clamp faz*/
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contato-form h2 {
+  font-size: 1.75rem;
+}
+
+.contato-form p {
+  margin-bottom: 12px;
+}
+
+.contato-form label {
+  font-weight: 500;
+  margin-top: 12px;
+}
+
+ /* AUMENTAR O TAMANHO DO INPUT DO FORM, HEIGHT*/
+
+.contato-form input,
+.contato-form textarea {
+  padding: 075.rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+  resize: vertical;
+}
+
+.contato-form button {
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 0.85rem 2rem;
+  border: none;
+  border-radius: 999px;
+  background-color: #14583f;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contato-form button:hover {
+  background-color: #0e4532;
 }
