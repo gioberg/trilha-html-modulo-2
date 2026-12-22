@@ -21,8 +21,8 @@
           </a>
 
           <nav class="header-botoes" aria-label="Navegação principal">
-            <a href="template.html" class="botao-menu active" aria-current="page">Home</a>
-            <a href="sobre.html" class="botao-menu">Sobre</a>
+            <a href="template.html" class="botao-menu" aria-current="page">Home</a>
+            <a href="sobre.html" class="botao-menu active">Sobre</a>
             <a href="servicos.html" class="botao-menu">
               Serviços <span class="nav-chevron" aria-hidden="true">⌄</span>
             </a>
@@ -36,7 +36,34 @@
 
         <!-- CONTENT -->
           <main>
-            
+            <div class="sobre-content">
+              <h1>Sobre nós</h1>
+              <p>Como surgirmos, nosso objetivo, missão e valores.</p>
+              <hr>
+
+              <div>
+                <h2>Nossa história</h2>
+                <p>A Health Care nasceu de uma ideia simples: cuidar de alguém começa por ouvir. Em 2009, um pequeno grupo de médicos e enfermeiros abriu a primeira clínica em São Paulo. Eles tinham visto de perto consultas apressadas e pacientes que saíam com mais dúvidas do que quando entraram.
+                As primeiras salas eram modestas, mas a proposta era clara: tempo para cada pessoa, explicações sem complicação e acompanhamento depois da consulta. A confiança cresceu de paciente em paciente, de família em família.
+                Com o tempo, a clínica atravessou fronteiras. Hoje, a Health Care está em São Paulo, Buenos Aires, Assunção e Miami, levando o mesmo jeito de cuidar a diferentes idiomas e culturas.</p>
+              </div>
+
+                <div>
+                  <h2>Missão</h2>
+                  <p>Cuidar da saúde das pessoas com atenção, competência e respeito, oferecendo um atendimento de qualidade em todas as fases da vida.</p>
+                </div>
+
+                <div>
+                  <h2>Valores</h2>
+                  <ul>
+                    <li><strong>Acolhimento:</strong> Cada paciente é recebido como uma pessoa, não como um número.</li>
+                    <li><strong>Ética:</strong> Agimos com honestidade, transparência e sigilo.</li>
+                    <li><strong>Excelência:</strong> Investimos em formação contínua e boas práticas.</li>
+                    <li><strong>Respeito à diversidade:</strong> Valorizamos cada história, idioma e cultura.</li>
+                    <li><strong>Compromisso:</strong> O cuidado continua depois que a consulta termina</li>
+                  </ul>
+                </div>
+            </div>
           </main>
 
         <!-- FOOTER -->
@@ -111,23 +138,5 @@
         </div>
       </div>
     </div>
-    <script>
-      const slides = document.querySelectorAll(".hero-slides .slide");
-      let slideAtual = 0;
-
-      function trocarImagemMedico() {
-        // Remove a classe 'active' da imagem atual
-        slides[slideAtual].classList.remove("active");
-
-        // Avança para o próximo índice (volta para 0 quando chega no fim)
-        slideAtual = (slideAtual + 1) % slides.length;
-
-        // Adiciona 'active' na nova imagem
-        slides[slideAtual].classList.add("active");
-      }
-
-      // Executa a troca a cada 4000 milissegundos (4 segundos)
-      setInterval(trocarImagemMedico, 4000);
-    </script>
   </body>
 </html>

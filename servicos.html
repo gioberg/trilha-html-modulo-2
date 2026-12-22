@@ -21,9 +21,9 @@
           </a>
 
           <nav class="header-botoes" aria-label="Navegação principal">
-            <a href="template.html" class="botao-menu active" aria-current="page">Home</a>
+            <a href="template.html" class="botao-menu" aria-current="page">Home</a>
             <a href="sobre.html" class="botao-menu">Sobre</a>
-            <a href="servicos.html" class="botao-menu">
+            <a href="servicos.html" class="botao-menu active">
               Serviços <span class="nav-chevron" aria-hidden="true">⌄</span>
             </a>
             <a href="contato.html" class="botao-menu">Contato</a>
@@ -36,7 +36,97 @@
 
         <!-- CONTENT -->
           <main>
-            
+            <section class="servicos-content">
+              <div class="cards-grid">
+
+                <!-- PEDIATRA -->
+                <article class="card-servico">
+                  <img src="imgs/doc1.jpg" alt="Foto médico pediatra">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Pediatria</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+                
+                <!-- CARDIOLOGIA -->
+                <article class="card-servico">
+                  <img src="imgs/doc2.jpg" alt="Foto médico cardiologista">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Cardiologia</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- TRAUMATOLOGIA -->
+
+                <article class="card-servico">
+                  <img src="imgs/doc3.webp" alt="Foto médico traumatologista">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Traumatologia</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- RADIO -->
+                <article class="card-servico">
+                  <img src="imgs/doc6.jpg" alt="Foto médico radiologia">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Radiologia</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- DERMATOLOGIA -->
+                <article class="card-servico">
+                  <img src="imgs/doc7.jpg" alt="Foto médico Dermatologia">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Dermatologia</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- ESTETICISTA -->
+                <article class="card-servico">
+                  <img src="imgs/doc5.jpg" alt="Foto médico ESTETICISTA">
+                  <div class="card-servico-corpo">
+                    <div>
+                      <h3>Esteticista</h3>
+                      <p>Clique no botão para agendar um horário</p>
+                    </div>
+                    <a href="contato.html" class="card-servico-botao" aria-label="Agendar consulta">
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </article>
+
+
+              </div>
+            </section>
           </main>
 
         <!-- FOOTER -->
@@ -111,23 +201,6 @@
         </div>
       </div>
     </div>
-    <script>
-      const slides = document.querySelectorAll(".hero-slides .slide");
-      let slideAtual = 0;
 
-      function trocarImagemMedico() {
-        // Remove a classe 'active' da imagem atual
-        slides[slideAtual].classList.remove("active");
-
-        // Avança para o próximo índice (volta para 0 quando chega no fim)
-        slideAtual = (slideAtual + 1) % slides.length;
-
-        // Adiciona 'active' na nova imagem
-        slides[slideAtual].classList.add("active");
-      }
-
-      // Executa a troca a cada 4000 milissegundos (4 segundos)
-      setInterval(trocarImagemMedico, 4000);
-    </script>
   </body>
 </html>
